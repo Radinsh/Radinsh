@@ -31,4 +31,12 @@ I'm interested in building technology that connects software with the physical w
 
 ---
 
+### Projects
+
+**Vision Sorting Box — FIRA Innovation**
+
+We developed a vision-based system to identify and sort objects using AI and a Raspberry Pi. It records detection results in Excel and is designed to integrate with mobile robots. I worked on the AI and electronics side of the project.
+
+---
+
 I'll use this space to document my projects, experiments, and progress as I continue learning and building.
