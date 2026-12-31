@@ -31,7 +31,11 @@ I'm interested in building technology that connects software with the physical w
 
 ---
 
-### Projects
+### Current & New Projects
+
+New projects will be added here as I document them.
+
+### Past Projects
 
 **Vision Sorting Box — FIRA Innovation**
 
