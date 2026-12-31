@@ -18,4 +18,17 @@ I'm interested in building technology that connects software with the physical w
 
 ---
 
+### Technical skills
+
+**Programming**  
+`Python` `C` `C++`
+
+**Embedded systems & hardware**  
+`Arduino` `Raspberry Pi` `STM32` `ESP32` `NVIDIA Jetson`
+
+**AI & software development**  
+`Computer Vision` `Artificial Intelligence` `Frontend Development` `Backend Development`
+
+---
+
 I'll use this space to document my projects, experiments, and progress as I continue learning and building.
